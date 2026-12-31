@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 210" width="720" height="210" role="img" aria-label="바커 표기로 그린 지점·대여계약 데이터 모델" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif">
+<title>바커 표기로 그린 지점·대여계약 데이터 모델</title>
+<rect class="paper" width="100%" height="100%" fill="#ffffff"/>
+<text x="708.0" y="20.0" font-size="14" class="soft" fill="#646b76" font-weight="400" text-anchor="end">바커 표기</text>
+<rect class="paper line ink" x="40.0" y="34.0" width="190.0" height="140.0" rx="14" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<text x="52.0" y="58.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">지점</text>
+<text x="54.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">#</text>
+<text x="72.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">지점코드</text>
+<text x="54.0" y="108.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">*</text>
+<text x="72.0" y="108.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">지점명</text>
+<text x="54.0" y="133.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">*</text>
+<text x="72.0" y="133.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">주소</text>
+<text x="54.0" y="158.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">*</text>
+<text x="72.0" y="158.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">전화번호</text>
+<rect class="paper line ink" x="480.0" y="34.0" width="200.0" height="140.0" rx="14" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<text x="492.0" y="58.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">대여계약</text>
+<text x="494.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">#</text>
+<text x="512.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">계약번호</text>
+<text x="494.0" y="108.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">*</text>
+<text x="512.0" y="108.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">대여일시</text>
+<text x="494.0" y="133.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">o</text>
+<text x="512.0" y="133.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">반납일시</text>
+<text x="494.0" y="158.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">*</text>
+<text x="512.0" y="158.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">대여요금</text>
+<path class="line ink" d="M230.0 72.0L355.0 72.0" fill="none" stroke="#0d1b3a" stroke-width="1.8" stroke-dasharray="7 5"/>
+<path class="line ink" d="M355.0 72.0L480.0 72.0" fill="none" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="480.0" y1="81.0" x2="464.0" y2="72.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="480.0" y1="63.0" x2="464.0" y2="72.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<text x="238.0" y="58.0" font-size="15" class="soft" fill="#646b76" font-weight="400" text-anchor="start">차를 내준다</text>
+<path class="line ink" d="M230.0 138.0L355.0 138.0" fill="none" stroke="#0d1b3a" stroke-width="1.8" stroke-dasharray="7 5"/>
+<path class="line ink" d="M355.0 138.0L480.0 138.0" fill="none" stroke="#0d1b3a" stroke-width="1.8" stroke-dasharray="7 5"/>
+<line class="line ink" x1="480.0" y1="147.0" x2="464.0" y2="138.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="480.0" y1="129.0" x2="464.0" y2="138.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<text x="238.0" y="124.0" font-size="15" class="soft" fill="#646b76" font-weight="400" text-anchor="start">차를 돌려받는다</text>
+</svg>

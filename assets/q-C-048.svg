@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" role="img" aria-label="바커 표기로 그린 회원 엔터티" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif">
+<title>바커 표기로 그린 회원 엔터티</title>
+<rect class="paper" width="100%" height="100%" fill="#ffffff"/>
+<text x="708.0" y="20.0" font-size="14" class="soft" fill="#646b76" font-weight="400" text-anchor="end">바커 표기</text>
+<rect class="paper line ink" x="250.0" y="26.0" width="220.0" height="165.0" rx="14" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<text x="262.0" y="50.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">회원</text>
+<text x="264.0" y="75.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">#</text>
+<text x="282.0" y="75.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">회원번호</text>
+<text x="264.0" y="100.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">*</text>
+<text x="282.0" y="100.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">회원명</text>
+<text x="264.0" y="125.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">*</text>
+<text x="282.0" y="125.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">가입일자</text>
+<text x="264.0" y="150.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">o</text>
+<text x="282.0" y="150.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">휴대전화번호</text>
+<text x="264.0" y="175.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">*</text>
+<text x="282.0" y="175.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">회원등급코드</text>
+</svg>

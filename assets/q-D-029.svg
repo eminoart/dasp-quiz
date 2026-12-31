@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" width="720" height="180" role="img" aria-label="배우, 출연, 영화의 IE 표기 모델" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif">
+<title>배우, 출연, 영화의 IE 표기 모델</title>
+<rect class="paper" width="100%" height="100%" fill="#ffffff"/>
+<text x="708.0" y="20.0" font-size="14" class="soft" fill="#646b76" font-weight="400" text-anchor="end">IE 표기</text>
+<text x="14.0" y="55.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">배우</text>
+<rect class="paper line ink" x="14.0" y="62.0" width="150.0" height="64.0" rx="0" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="14.0" y1="94.0" x2="164.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.4"/>
+<text x="24.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">배우번호</text>
+<text x="24.0" y="115.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">배우명</text>
+<text x="272.0" y="55.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">출연</text>
+<rect class="paper line ink" x="272.0" y="62.0" width="176.0" height="89.0" rx="12" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="272.0" y1="119.0" x2="448.0" y2="119.0" stroke="#0d1b3a" stroke-width="1.4"/>
+<text x="282.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">배우번호(FK)</text>
+<text x="282.0" y="108.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">영화번호(FK)</text>
+<text x="282.0" y="140.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">배역명</text>
+<text x="550.0" y="55.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">영화</text>
+<rect class="paper line ink" x="550.0" y="62.0" width="156.0" height="64.0" rx="0" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="550.0" y1="94.0" x2="706.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.4"/>
+<text x="560.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">영화번호</text>
+<text x="560.0" y="115.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">영화명</text>
+<path class="line ink" d="M164.0 94.0L272.0 94.0" fill="none" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="174.0" y1="86.0" x2="174.0" y2="102.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="182.0" y1="86.0" x2="182.0" y2="102.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="272.0" y1="103.0" x2="256.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="272.0" y1="85.0" x2="256.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<circle class="paper line ink" cx="244.0" cy="94.0" r="5.5" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<path class="line ink" d="M550.0 94.0L448.0 94.0" fill="none" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="540.0" y1="102.0" x2="540.0" y2="86.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="532.0" y1="102.0" x2="532.0" y2="86.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="448.0" y1="85.0" x2="464.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="448.0" y1="103.0" x2="464.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="471.0" y1="86.0" x2="471.0" y2="102.0" stroke="#0d1b3a" stroke-width="1.8"/>
+</svg>

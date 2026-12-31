@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" width="720" height="180" role="img" aria-label="IE 표기로 그린 시설·시설장비·장비 데이터 모델" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif">
+<title>IE 표기로 그린 시설·시설장비·장비 데이터 모델</title>
+<rect class="paper" width="100%" height="100%" fill="#ffffff"/>
+<text x="708.0" y="20.0" font-size="14" class="soft" fill="#646b76" font-weight="400" text-anchor="end">IE 표기</text>
+<text x="16.0" y="55.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">시설</text>
+<rect class="paper line ink" x="16.0" y="62.0" width="164.0" height="64.0" rx="0" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="16.0" y1="94.0" x2="180.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.4"/>
+<text x="26.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">시설번호</text>
+<text x="26.0" y="115.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">시설명</text>
+<text x="270.0" y="55.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">시설장비</text>
+<rect class="paper line ink" x="270.0" y="62.0" width="184.0" height="89.0" rx="12" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="270.0" y1="119.0" x2="454.0" y2="119.0" stroke="#0d1b3a" stroke-width="1.4"/>
+<text x="280.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">시설번호(FK)</text>
+<text x="280.0" y="108.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">장비코드(FK)</text>
+<text x="280.0" y="140.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">비치수량</text>
+<text x="544.0" y="55.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">장비</text>
+<rect class="paper line ink" x="544.0" y="62.0" width="160.0" height="64.0" rx="0" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="544.0" y1="94.0" x2="704.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.4"/>
+<text x="554.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">장비코드</text>
+<text x="554.0" y="115.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">장비명</text>
+<path class="line ink" d="M180.0 94.0L270.0 94.0" fill="none" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="190.0" y1="86.0" x2="190.0" y2="102.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="198.0" y1="86.0" x2="198.0" y2="102.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="270.0" y1="103.0" x2="254.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="270.0" y1="85.0" x2="254.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<circle class="paper line ink" cx="242.0" cy="94.0" r="5.5" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<path class="line ink" d="M544.0 94.0L454.0 94.0" fill="none" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="534.0" y1="102.0" x2="534.0" y2="86.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="526.0" y1="102.0" x2="526.0" y2="86.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="454.0" y1="85.0" x2="470.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="454.0" y1="103.0" x2="470.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<circle class="paper line ink" cx="482.0" cy="94.0" r="5.5" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+</svg>

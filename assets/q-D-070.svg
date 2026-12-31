@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 195" width="720" height="195" role="img" aria-label="대여점, 차량의 바커 표기 모델" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif">
+<title>대여점, 차량의 바커 표기 모델</title>
+<rect class="paper" width="100%" height="100%" fill="#ffffff"/>
+<text x="708.0" y="20.0" font-size="14" class="soft" fill="#646b76" font-weight="400" text-anchor="end">바커 표기</text>
+<rect class="paper line ink" x="60.0" y="40.0" width="190.0" height="90.0" rx="14" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<text x="72.0" y="64.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">대여점</text>
+<text x="74.0" y="89.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">#</text>
+<text x="92.0" y="89.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">대여점번호</text>
+<text x="74.0" y="114.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">*</text>
+<text x="92.0" y="114.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">대여점명</text>
+<rect class="paper line ink" x="450.0" y="40.0" width="210.0" height="140.0" rx="14" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<text x="462.0" y="64.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">차량</text>
+<text x="464.0" y="89.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">#</text>
+<text x="482.0" y="89.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">차량번호</text>
+<text x="464.0" y="114.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">*</text>
+<text x="482.0" y="114.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">차종명</text>
+<text x="464.0" y="139.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">*</text>
+<text x="482.0" y="139.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">하루요금</text>
+<text x="464.0" y="164.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">o</text>
+<text x="482.0" y="164.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">비고</text>
+<path class="line ink" d="M250.0 85.0L350.0 85.0" fill="none" stroke="#0d1b3a" stroke-width="1.8" stroke-dasharray="7 5"/>
+<path class="line ink" d="M350.0 85.0L450.0 85.0" fill="none" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="450.0" y1="94.0" x2="434.0" y2="85.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="450.0" y1="76.0" x2="434.0" y2="85.0" stroke="#0d1b3a" stroke-width="1.8"/>
+</svg>

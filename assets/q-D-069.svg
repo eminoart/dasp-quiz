@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" width="720" height="180" role="img" aria-label="건물, 강의실, 강의의 IE 표기 모델" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif">
+<title>건물, 강의실, 강의의 IE 표기 모델</title>
+<rect class="paper" width="100%" height="100%" fill="#ffffff"/>
+<text x="708.0" y="20.0" font-size="14" class="soft" fill="#646b76" font-weight="400" text-anchor="end">IE 표기</text>
+<text x="14.0" y="55.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">건물</text>
+<rect class="paper line ink" x="14.0" y="62.0" width="150.0" height="64.0" rx="0" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="14.0" y1="94.0" x2="164.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.4"/>
+<text x="24.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">건물번호</text>
+<text x="24.0" y="115.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">건물명</text>
+<text x="272.0" y="55.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">강의실</text>
+<rect class="paper line ink" x="272.0" y="62.0" width="176.0" height="89.0" rx="0" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="272.0" y1="94.0" x2="448.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.4"/>
+<text x="282.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">강의실번호</text>
+<text x="282.0" y="115.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">건물번호(FK)</text>
+<text x="282.0" y="140.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">좌석수</text>
+<text x="550.0" y="55.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">강의</text>
+<rect class="paper line ink" x="550.0" y="62.0" width="156.0" height="89.0" rx="0" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="550.0" y1="94.0" x2="706.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.4"/>
+<text x="560.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">강의번호</text>
+<text x="560.0" y="115.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">강의실번호(FK)</text>
+<text x="560.0" y="140.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">강의명</text>
+<path class="line ink" d="M164.0 94.0L272.0 94.0" fill="none" stroke="#0d1b3a" stroke-width="1.8" stroke-dasharray="7 5"/>
+<line class="line ink" x1="174.0" y1="86.0" x2="174.0" y2="102.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="182.0" y1="86.0" x2="182.0" y2="102.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="272.0" y1="103.0" x2="256.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="272.0" y1="85.0" x2="256.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<circle class="paper line ink" cx="244.0" cy="94.0" r="5.5" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<path class="line ink" d="M448.0 106.5L550.0 106.5" fill="none" stroke="#0d1b3a" stroke-width="1.8" stroke-dasharray="7 5"/>
+<line class="line ink" x1="458.0" y1="98.5" x2="458.0" y2="114.5" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="466.0" y1="98.5" x2="466.0" y2="114.5" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="550.0" y1="115.5" x2="534.0" y2="106.5" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="550.0" y1="97.5" x2="534.0" y2="106.5" stroke="#0d1b3a" stroke-width="1.8"/>
+<circle class="paper line ink" cx="522.0" cy="106.5" r="5.5" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+</svg>

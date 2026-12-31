@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 190" width="720" height="190" role="img" aria-label="직원, 직원소속이력의 IE 표기 모델" font-family="Pretendard, 'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', sans-serif">
+<title>직원, 직원소속이력의 IE 표기 모델</title>
+<rect class="paper" width="100%" height="100%" fill="#ffffff"/>
+<text x="708.0" y="20.0" font-size="14" class="soft" fill="#646b76" font-weight="400" text-anchor="end">IE 표기</text>
+<text x="60.0" y="55.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">직원</text>
+<rect class="paper line ink" x="60.0" y="62.0" width="190.0" height="64.0" rx="0" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="60.0" y1="94.0" x2="250.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.4"/>
+<text x="70.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">직원번호</text>
+<text x="70.0" y="115.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">직원명</text>
+<text x="450.0" y="55.0" font-size="18" class="ink" fill="#0d1b3a" font-weight="700" text-anchor="start">직원소속이력</text>
+<rect class="paper line ink" x="450.0" y="62.0" width="210.0" height="114.0" rx="12" fill="#ffffff" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="450.0" y1="144.0" x2="660.0" y2="144.0" stroke="#0d1b3a" stroke-width="1.4"/>
+<text x="460.0" y="83.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">직원번호(FK)</text>
+<text x="460.0" y="108.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">소속시작일자</text>
+<text x="460.0" y="133.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">소속종료일자</text>
+<text x="460.0" y="165.0" font-size="17" class="ink" fill="#0d1b3a" font-weight="400" text-anchor="start">부서코드</text>
+<path class="line ink" d="M250.0 94.0L450.0 94.0" fill="none" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="260.0" y1="86.0" x2="260.0" y2="102.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="268.0" y1="86.0" x2="268.0" y2="102.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="450.0" y1="103.0" x2="434.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="450.0" y1="85.0" x2="434.0" y2="94.0" stroke="#0d1b3a" stroke-width="1.8"/>
+<line class="line ink" x1="427.0" y1="102.0" x2="427.0" y2="86.0" stroke="#0d1b3a" stroke-width="1.8"/>
+</svg>
